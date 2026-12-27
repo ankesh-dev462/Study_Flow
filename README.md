@@ -1,5 +1,4 @@
-# Study_Flow
-Study Flow - A platform for managing study materials and learning progress.
+
 # Study Flow – Your Smart Study Companion
 
 A full-stack student productivity application designed to help students organize academic subjects, manage study tasks, and track their learning progress through an interactive dashboard.
